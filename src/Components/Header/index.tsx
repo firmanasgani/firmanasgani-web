@@ -11,9 +11,10 @@ const Header = () => {
                     height={32}
                 />
             </div>
-            <nav className="flex space-x-4">
+            <nav className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2">
                 <a href="/" className="hover:underline">Home</a>
                 <a href="/projects" className="hover:underline">Projects</a>
+                <a href="/products" className="hover:underline">Products</a>
                 <a href="/about-me" className="hover:underline">About Me</a>
             </nav>
         </header>
